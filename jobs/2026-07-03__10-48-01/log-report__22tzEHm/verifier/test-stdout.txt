@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.20, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py F..                                             [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+report = {'status_codes': {'200': 5, '401': 1}, 'top_path': '/index.html', 'total_requests': 1006, 'unique_ips': 3}
+
+    def test_total_requests(report):
+        """Verifies criterion 1: total_requests (int): How many total requests there were."""
+>       assert report.get("total_requests") == 6
+E       AssertionError: assert 1006 == 6
+E        +  where 1006 = <built-in method get of dict object at 0xffffa262f8c0>('total_requests')
+E        +    where <built-in method get of dict object at 0xffffa262f8c0> = {'status_codes': {'200': 5, '401': 1}, 'top_path': '/index.html', 'total_requests': 1006, 'unique_ips': 3}.get
+
+/tests/test_outputs.py:11: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: assert...
+========================= 1 failed, 2 passed in 0.01s ==========================

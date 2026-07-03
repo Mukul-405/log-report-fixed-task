@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783055939.4433668,
+            "stop": 1783055939.4527133
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.000411748999908923,
+                "start": 1783055939.4472637,
+                "stop": 1783055939.4517937,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "report = {'status_codes': {'200': 5, '401': 1}, 'top_path': '/index.html', 'total_requests': 1006, 'unique_ips': 3}\n\n    def test_total_requests(report):\n        \"\"\"Verifies criterion 1: total_requests (int): How many total requests there were.\"\"\"\n>       assert report.get(\"total_requests\") == 6\nE       AssertionError: assert 1006 == 6\nE        +  where 1006 = <built-in method get of dict object at 0xffffa262f8c0>('total_requests')\nE        +    where <built-in method get of dict object at 0xffffa262f8c0> = {'status_codes': {'200': 5, '401': 1}, 'top_path': '/index.html', 'total_requests': 1006, 'unique_ips': 3}.get\n\n/tests/test_outputs.py:11: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_status_codes",
+                "status": "passed",
+                "duration": 0.00026995899997928063,
+                "start": 1783055939.4518669,
+                "stop": 1783055939.452221,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0002522930000168344,
+                "start": 1783055939.4522827,
+                "stop": 1783055939.452609,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
